@@ -1,0 +1,30 @@
+{
+  "name": "learnharness-bluelearn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "description": "Browse Bluelearn's open course catalog and learn its guides in LearnHarness lessons.",
+  "scripts": {
+    "sdk": "node scripts/setup-sdk.mjs",
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "install:local": "node scripts/build.mjs && node scripts/install-plugin-local.mjs"
+  },
+  "dependencies": {
+    "typebox": "^1.4.7"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-agent-core": "1.7.0",
+    "@earendil-works/pi-ai": "1.7.0",
+    "@types/node": "^24.13.3",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "apiVersion": 1,
+  "id": "bluelearn",
+  "name": "Bluelearn",
+  "version": "0.1.0",
+  "minAppVersion": "0.8.0",
+  "description": "Unofficial. Browse Bluelearn's open guides, objectives and subjects, read them in the app, and learn any guide or course in a LearnHarness lesson that teaches from the guide itself. Tracks your progress per guide.",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}
