@@ -80,6 +80,24 @@ npm run install:local -- <LearnHarness data folder>/plugins
 Then enable **Bluelearn** in Settings → Community plugins and restart LearnHarness.
 `npm run smoke` checks the parser against the live Bluelearn API, using about ten requests.
 
+Prebuilt packages are on the [Releases](https://github.com/All-Light/learnharness-bluelearn/releases)
+page. Extract the ZIP into your LearnHarness plugins folder; it contains `bluelearn/dist/`.
+
+## Releasing
+
+1. Bump `version` in `manifest.json` and `package.json`, and add a `## <version>`
+   section to `CHANGELOG.md`.
+2. Commit and push.
+3. Run `npm run release -- --publish`.
+
+The script typechecks, tests and builds. It packs `dist/` into
+`release/bluelearn-<version>.zip` in the catalog's `<id>/dist/` layout and creates the GitHub
+Release `v<version>` on the pushed commit, with that changelog section as notes. It refuses
+if the commit isn't pushed, if the files that go into `dist/` differ from it, or if the tag
+exists. Files are dated by the commit, so anyone can rebuild a release and compare its
+SHA-256. Without `--publish` it only writes the ZIP. The repository has the
+`learnharness-plugin` topic for LearnHarness's plugin discovery.
+
 ## License
 
 AGPL-3.0-only (see `LICENSE`). Bundled TypeBox: MIT (`dist/licenses/`).

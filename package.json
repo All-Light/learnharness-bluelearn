@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "test": "tsx --test tests/*.test.ts",
     "smoke": "tsx scripts/smoke.ts",
-    "install:local": "node scripts/build.mjs && node scripts/install-plugin-local.mjs"
+    "install:local": "node scripts/build.mjs && node scripts/install-plugin-local.mjs",
+    "release": "npm run typecheck && npm test && npm run build && node scripts/release.mjs"
   },
   "dependencies": {
     "typebox": "^1.4.7"
