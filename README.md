@@ -6,6 +6,8 @@ LearnHarness lesson that teaches from the guide itself. Progress is tracked per 
 
 This is an unofficial plugin. It is not made or endorsed by Bluelearn.
 
+![The Bluelearn page: Bluelearn's curated courses, each with your progress](docs/screenshots/library.png)
+
 ## What it does
 
 - **Catalog.** A **Bluelearn** page in the sidebar with four tabs:
@@ -29,6 +31,31 @@ This is an unofficial plugin. It is not made or endorsed by Bluelearn.
   - **Practise** does the same for a practice session, with problems based on the guide.
 - **During a lesson.** The **Bluelearn guide** button in the lesson's top bar opens the
   guide over the lesson, images included.
+
+### Screenshots
+
+The progress shown is example data.
+
+**A course in order.** A curated course in its parts, with the guides you have learned and
+the one to continue with.
+
+![A curated Bluelearn course in parts, with learned guides and a Continue button](docs/screenshots/course.png)
+
+**The reader.** A guide with its images, what it builds on, and buttons to learn or practise it.
+
+![A Bluelearn guide in the reader, with what it builds on and its images](docs/screenshots/guide.png)
+
+**Learn the path.** The guide and every guide it builds on, in learning order.
+
+![The learning path to a guide: its prerequisites in learning order](docs/screenshots/path.png)
+
+**My learning.** Courses you started, guides in progress and guides learned.
+
+![The My learning tab with a course, guides in progress and learned guides](docs/screenshots/my-learning.png)
+
+**During a lesson.** The Bluelearn guide button in the top bar opens the guide over the lesson.
+
+![A lesson with its Bluelearn guide open over it](docs/screenshots/lesson.png)
 
 ### Starting a lesson
 
